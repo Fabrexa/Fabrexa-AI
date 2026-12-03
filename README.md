@@ -83,7 +83,7 @@ After the reply and optional image pipeline are complete, background analysis ex
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/Ali-Sdg90/Fabrexa-AI.git
+git clone https://github.com/Fabrexa/Fabrexa-AI.git
 cd Fabrexa-AI
 npm install
 ```
@@ -254,7 +254,7 @@ scripts/             # Maintenance tools and optional Windows autostart helper
 
 ## Project website
 
-[Visit the live project website](https://ali-sdg.is-a.dev/Fabrexa-AI/).
+[Visit the live project website](https://fabrexa.github.io/Fabrexa-AI/).
 
 The landing page is plain HTML, CSS, and JavaScript. Preview it locally with:
 

@@ -16,6 +16,8 @@
     --line-strong: #3a3543;
     --container: 1120px;
     --narrow: 920px;
+    --header-height: 76px;
+    --sticky-content-top: calc(var(--header-height) + 24px);
 }
 
 * {
@@ -24,7 +26,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 90px;
+    scroll-padding-top: var(--sticky-content-top);
 }
 
 body {
@@ -111,7 +113,7 @@ code {
 
 .nav-wrap {
     display: flex;
-    min-height: 76px;
+    min-height: var(--header-height);
     align-items: center;
     justify-content: space-between;
     gap: 30px;
@@ -391,7 +393,7 @@ code {
 
 .overview-copy {
     position: sticky;
-    top: 48px;
+    top: var(--sticky-content-top);
 }
 
 .overview-copy h2 {
@@ -579,7 +581,7 @@ code {
 .install-intro {
     align-self: start;
     position: sticky;
-    top: 42px;
+    top: var(--sticky-content-top);
 }
 
 .install h2 {
@@ -858,13 +860,17 @@ code {
 }
 
 @media (max-width: 720px) {
+    :root {
+        --header-height: 68px;
+    }
+
     .container,
     .narrow {
         width: min(calc(100% - 34px), var(--container));
     }
 
     .nav-wrap {
-        min-height: 68px;
+        min-height: var(--header-height);
     }
 
     .menu-button {
